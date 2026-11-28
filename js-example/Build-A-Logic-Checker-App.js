@@ -12,5 +12,8 @@ if(isTimmyAGamer){
   console.log("Timmy loves to play World of Warcraft.");
 }
 
-
 const timmyAge = 18;
+
+if(timmyAge >= 16){
+  console.log("Timmy is old enough to drive.");
+}
