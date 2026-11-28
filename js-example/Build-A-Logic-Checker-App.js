@@ -1,1 +1,2 @@
 
+const hasDeveloperJob = true;
