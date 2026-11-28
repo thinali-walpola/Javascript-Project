@@ -15,3 +15,9 @@ console.log(`Coins is currently ${coins}`);
 
 let updatedCoins = --coins;
 console.log(`Coins is now ${updatedCoins}`);
+
+let health = 7;
+console.log(`Health is currently ${health}`);
+
+let newHealth = health--;
+console.log(`Health is still ${newHealth}`);
