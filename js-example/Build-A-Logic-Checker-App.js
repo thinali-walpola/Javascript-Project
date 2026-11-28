@@ -7,3 +7,7 @@ if(hasDeveloperJob){
 
 
 const isTimmyAGamer = false;
+
+if(isTimmyAGamer){
+  console.log("Timmy loves to play World of Warcraft.");
+}
