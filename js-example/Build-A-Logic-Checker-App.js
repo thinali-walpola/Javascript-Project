@@ -1,5 +1,8 @@
 
-const truthyOrFalsy = "freeCodeCamp";
+const truthyOrFalsy = "";
 
-console.log(Boolean(truthyOrFalsy));
+if(truthyOrFalsy != 'freeCodeCamp'){
+
+  console.log(Boolean(truthyOrFalsy));
+}
 
