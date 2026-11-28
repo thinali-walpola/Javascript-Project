@@ -1,2 +1,5 @@
 
-let truthyOrFalsy = true;
+const truthyOrFalsy = true;
+
+console.log(Boolean(truthyOrFalsy));
+
