@@ -1,7 +1,7 @@
 let counter = 10;
 console.log(`Counter is currently ${counter}`);
 
-let updatedCounter = counter++;
+let updatedCounter = ++counter;
 console.log(`Counter is now ${updatedCounter}`);
 
 let score = 8;
