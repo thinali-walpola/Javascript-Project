@@ -16,4 +16,4 @@ function maskEmail(email) {
 
   return firstChar + maskedPart + lastChar + domain;
 }
-
+console.log(maskEmail(email));
