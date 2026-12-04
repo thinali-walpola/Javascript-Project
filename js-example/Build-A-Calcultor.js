@@ -36,3 +36,8 @@ console.log(calculateQuotient(3, 0));
   }else{
     return num1 / num2;
   }
+}
+
+function calculateSquare(num) {
+  return num1 ** num2;
+}
