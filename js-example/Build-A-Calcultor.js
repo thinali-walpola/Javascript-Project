@@ -1,12 +1,7 @@
 
-function addTwoAndSeven() {
-  let sum = 2 + 7;
-  return sum;
+function add(a,b) {
+  return a + b;
 }
 
-console.log(addTwoAndSeven());
+console.log(add(2,7));
 
-function addThreeAndFour() {
-  return 3 + 4;
-}
-console.log(addThreeAndFour());
