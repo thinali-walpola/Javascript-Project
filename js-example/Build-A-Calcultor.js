@@ -32,7 +32,7 @@ console.log(calculateQuotient(7, 11));
 
 console.log(calculateQuotient(3, 0));
   if(num1 / num2 ==Infinity){
-      console.log("Error: Division by zero");
+    return "Error: Division by zero";
   }else{
     return num1 / num2;
   }
