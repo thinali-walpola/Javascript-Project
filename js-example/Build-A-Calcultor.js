@@ -5,3 +5,7 @@ function addTwoAndSeven() {
 }
 
 console.log(addTwoAndSeven());
+
+function addThreeAndFour() {
+  return 3 + 4;
+}
