@@ -4,3 +4,7 @@ function booWho(bool) {
 }
 
 console.log("-------------------- Build an Email Masker --------------------");
+const email = "myEmail@email.com";
+function maskEmail(email) {
+  return "email";
+}
