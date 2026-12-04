@@ -39,5 +39,5 @@ console.log(calculateQuotient(3, 0));
 }
 
 function calculateSquare(num) {
-  return num1 ** num2;
+  return num ** 2;
 }
