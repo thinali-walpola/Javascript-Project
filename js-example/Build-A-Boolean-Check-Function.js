@@ -30,6 +30,6 @@ let minCreditScoreForCar = 650;
 
 function getLoanMessage(annualIncome, creditScore) {
   if(annualIncome >= minIncomeForDuplex && creditScore >= minCreditScoreForDuplex) {
-    console.log("You qualify for a duplex, condo, and car loan.");
+    return "You qualify for a duplex, condo, and car loan.";
   }
 }
