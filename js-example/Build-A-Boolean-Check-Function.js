@@ -67,7 +67,30 @@ function convertCtoF(c) {
  convertCtoF(30);
 
  console.log("-------------------- Build a Card Counting Assistant --------------------");
- let  count = 0;
- function cardCounter(Bet, Hold) {
-  return count;
- }
+ 
+ let count = 0;
+
+function cardCounter(card) {
+  switch (card) {
+    case 2:
+    case 3:
+    case 4:
+    case 5:
+    case 6:
+      count++;
+      break;
+    case 10:
+    case "J":
+    case "Q":
+    case "K":
+    case "A":
+      count--;
+      break;
+  }
+
+  if (count > 0) {
+    return count + " Bet";
+  } else {
+    return count + " Hold";
+  }
+}
