@@ -94,3 +94,5 @@ function cardCounter(card) {
     return count + " Hold";
   }
 }
+
+ console.log("-------------------- Build a Leap Year Calculator --------------------");
