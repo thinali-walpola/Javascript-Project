@@ -95,7 +95,7 @@ function cardCounter(card) {
   }
 }
 
- console.log("-------------------- Build a Leap Year Calculator --------------------");
+console.log("-------------------- Build a Leap Year Calculator --------------------");
 const year = 2000;
  function isLeapYear(year) {
   if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
@@ -106,3 +106,5 @@ const year = 2000;
 }
 const result = isLeapYear(year);
 console.log(result);
+
+console.log("-------------------- Implement the Truncate a String Algorithm --------------------");
