@@ -103,3 +103,5 @@ function cardCounter(card) {
     return year + " is not a leap year.";
   }
 }
+const result = isLeapYear(year);
+console.log(result);
