@@ -116,3 +116,13 @@ function truncateString(str, num) {
   return str;
 }
 truncateString("Peter Piper picked a peck of pickled peppers", 11);
+
+console.log("-------------------- Implement the Truncate a String Algorithm  --------------------");
+
+function confirmEnding(str, target) {
+  return str.slice(str.length - target.length) === target;
+}
+
+confirmEnding("Bastian", "n");
+confirmEnding("Connor", "n");
+confirmEnding("Walking on water and developing software from a specification are easy if both are frozen", "specification");
