@@ -17,3 +17,7 @@ function maskEmail(email) {
   return firstChar + maskedPart + lastChar + domain;
 }
 console.log(maskEmail(email));
+
+
+
+console.log("-------------------- Build an Loan Qualify Checker--------------------");
