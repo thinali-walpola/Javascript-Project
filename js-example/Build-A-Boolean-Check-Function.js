@@ -53,3 +53,5 @@ console.log(duplexLoanMsg);
 console.log(condoLoanMsg);
 console.log(carLoanMsg);
 console.log(noLoanMsg);
+
+console.log("-------------------- Build a Celsius to Fahrenheit Converter--------------------");
