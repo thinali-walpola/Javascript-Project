@@ -107,4 +107,12 @@ const year = 2000;
 const result = isLeapYear(year);
 console.log(result);
 
-console.log("-------------------- Implement the Truncate a String Algorithm --------------------");
+console.log("-------------------- Implement the Truncate a String Algorithm  --------------------");
+
+function truncateString(str, num) {
+  if (str.length > num) {
+    return str.slice(0, num) + "...";
+  }
+  return str;
+}
+truncateString("Peter Piper picked a peck of pickled peppers", 11);
