@@ -48,3 +48,8 @@ const duplexLoanMsg	= getLoanMessage(85000, 850);
 const condoLoanMsg = getLoanMessage(65000, 690);
 const carLoanMsg	= getLoanMessage(45000, 660);
 const noLoanMsg	 = getLoanMessage(25000, 550);
+
+console.log(duplexLoanMsg);
+console.log(condoLoanMsg);
+console.log(carLoanMsg);
+console.log(noLoanMsg);
