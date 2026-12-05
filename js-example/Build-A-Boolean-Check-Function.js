@@ -55,3 +55,13 @@ console.log(carLoanMsg);
 console.log(noLoanMsg);
 
 console.log("-------------------- Build a Celsius to Fahrenheit Converter--------------------");
+function convertCtoF(c) {
+  return (c * 9/5 )+ 32;
+
+}
+ convertCtoF(0);
+ convertCtoF(-30);
+ convertCtoF(-10);
+ convertCtoF(0);
+ convertCtoF(20);
+ convertCtoF(30);
