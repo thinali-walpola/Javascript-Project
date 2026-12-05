@@ -117,7 +117,7 @@ function truncateString(str, num) {
 }
 truncateString("Peter Piper picked a peck of pickled peppers", 11);
 
-console.log("-------------------- Implement the Truncate a String Algorithm  --------------------");
+console.log("-------------------- Build a Confirm the Ending Tool  --------------------");
 
 function confirmEnding(str, target) {
   return str.slice(str.length - target.length) === target;
