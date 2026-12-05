@@ -54,7 +54,7 @@ console.log(condoLoanMsg);
 console.log(carLoanMsg);
 console.log(noLoanMsg);
 
-console.log("-------------------- Build a Celsius to Fahrenheit Converter--------------------");
+console.log("-------------------- Build a Celsius to Fahrenheit Converter --------------------");
 function convertCtoF(c) {
   return (c * 9/5 )+ 32;
 
@@ -65,3 +65,5 @@ function convertCtoF(c) {
  convertCtoF(0);
  convertCtoF(20);
  convertCtoF(30);
+
+ console.log("-------------------- Build a Card Counting Assistant --------------------");
