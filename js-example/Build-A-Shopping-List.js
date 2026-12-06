@@ -20,3 +20,5 @@ console.log("It looks like we need to get some cooking oil.");
 
 shoppingList.unshift("Vegetable Oil");
 console.log(getShoppingListMsg(shoppingList));
+
+shoppingList.push("Popcorn", "Beef Jerky", "Potato Chips");
