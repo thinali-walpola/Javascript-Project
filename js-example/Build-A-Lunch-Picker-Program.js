@@ -6,6 +6,7 @@ const lunches = [];
 function addLunchToEnd(lunches, item) {
   lunches.push(item);
   console.log(`${item} added to the end of the lunch menu.`);
+  return lunches;
 }
 
 addLunchToEnd(lunches, "Pizza");
@@ -13,7 +14,7 @@ addLunchToEnd(lunches, "Tacos");
 
 console.log(lunches);
 lunches.push("Burger");
-console.log(lunches);
+
 
 
 function addLunchToStart() {
