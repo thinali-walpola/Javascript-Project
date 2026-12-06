@@ -22,3 +22,4 @@ shoppingList.unshift("Vegetable Oil");
 console.log(getShoppingListMsg(shoppingList));
 
 shoppingList.push("Popcorn", "Beef Jerky", "Potato Chips");
+console.log(getShoppingListMsg(shoppingList));
