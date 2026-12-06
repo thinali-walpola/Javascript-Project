@@ -8,7 +8,12 @@ function addLunchToEnd(lunches, item) {
   console.log(`${item} added to the end of the lunch menu.`);
 }
 
+addLunchToEnd(lunches, "Pizza");
 addLunchToEnd(lunches, "Tacos");
+
+console.log(lunches);
+lunches.push("Burger");
+console.log(lunches);
 
 
 function addLunchToStart() {
