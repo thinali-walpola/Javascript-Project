@@ -9,3 +9,4 @@ shoppingList.push('Apples');
 function getShoppingListMsg( shoppingList) {
   return "Current Shopping List: " + shoppingList ;
 }
+console.log(getShoppingListMsg(shoppingList));
