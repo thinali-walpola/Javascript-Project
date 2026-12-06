@@ -11,3 +11,4 @@ function getShoppingListMsg( shoppingList) {
   return "Current Shopping List: " + shoppingList ;
 }
 console.log(getShoppingListMsg(shoppingList));
+console.log("It looks like we need to get some cooking oil.");
