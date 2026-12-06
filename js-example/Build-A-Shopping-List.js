@@ -1,2 +1,2 @@
 
-console,log("Grocery shopping list");
+console.log("Grocery shopping list");
