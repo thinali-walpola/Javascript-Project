@@ -54,7 +54,7 @@ function showLunchMenu(arr) {
   }
 }
 
-/*Build a Lunch Picker Program
+/*          Build a Lunch Picker Program
 In this lab, you'll build a program that helps in managing lunch options. You'll work with an array of lunches, add and remove items from the array, and randomly select a lunch option.
 
 Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
