@@ -2,10 +2,14 @@
 console.log("---------------------- Build a Lunch Picker Program ----------------------");
 
 const lunches = [];
-function addLunchToEnd() {
 
+function addLunchToEnd(lunches, item) {
+  lunches.push(item);
+  console.log(`${item} added to the end of the lunch menu.`);
 }
-console.log(Lunch Item +"  added to the end of the lunch menu.");
+
+addLunchToEnd(lunches, "Tacos");
+
 
 function addLunchToStart() {
 
