@@ -23,3 +23,4 @@ console.log(getShoppingListMsg(shoppingList));
 
 shoppingList.push("Popcorn", "Beef Jerky", "Potato Chips");
 console.log(getShoppingListMsg(shoppingList));
+console.log("This looks like too much junk food.");
