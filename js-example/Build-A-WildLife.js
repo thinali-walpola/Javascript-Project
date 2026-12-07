@@ -1,4 +1,6 @@
 
 
 console.log("---------------------- Build a Golf Score Translator ----------------------");
-const tiger = {}; // emty object
+const tiger = {
+      species : "Tiger" // propert : value
+}; // empty object
