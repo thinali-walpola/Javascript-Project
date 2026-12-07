@@ -14,7 +14,7 @@ const elephant = {
   isEndangered: true
 };
 
-function getSpecies(animal) {
+const getSpecies = (animal) => {
   return animal.species;
 }
 console.log(getSpecies(tiger)); // tiger
