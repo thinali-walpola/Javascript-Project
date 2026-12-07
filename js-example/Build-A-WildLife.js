@@ -28,3 +28,4 @@ const addHabitat = (animal,habitat) => {
   animal.habitat = habitat;
   return habitat;
 }
+console.log(addHabitat(tiger, "Rainforest"));
