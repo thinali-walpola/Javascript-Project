@@ -13,3 +13,7 @@ const elephant = {
   age: 10,
   isEndangered: true
 };
+
+function getSpecies(animal) {
+
+}
