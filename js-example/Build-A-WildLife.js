@@ -15,5 +15,5 @@ const elephant = {
 };
 
 function getSpecies(animal) {
-
+    return species ;
 }
