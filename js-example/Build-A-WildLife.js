@@ -37,8 +37,8 @@ const updateAge = (animal, newAge) => {
 }
 console.log(updateAge(elephant, 12));
 
-const removeEndangeredStatus = (animal, delete) => {
-  animal.isEndangerd = delete;
+const removeEndangeredStatus = (animal) => {
+  delete animal.isEndangerd;
   return animal;
 };
 console.log(removeEndangeredStatus(tiger));
