@@ -29,3 +29,9 @@ const addHabitat = (animal,habitat) => {
   return animal;     // return the updated object
 }
 console.log(addHabitat(tiger, "Rainforest"));
+
+const updateAge = (animal, newAge) => {
+  animal.age = newAge;
+  return animal;
+}
+console.log(updateAge(elephant, 12));
