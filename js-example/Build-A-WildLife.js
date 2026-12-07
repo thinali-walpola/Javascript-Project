@@ -25,7 +25,7 @@ const getAge = (animal) => {
 console.log(getAge(tiger));
 
 const addHabitat = (animal,habitat) => {
-  animal.habitat = habitat;
-  return habitat;
+  animal.habitat = habitat;   // add new property using dot notation
+  return habitat;     // return the updated object
 }
 console.log(addHabitat(tiger, "Rainforest"));
