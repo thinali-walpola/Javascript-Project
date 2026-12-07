@@ -17,3 +17,4 @@ const elephant = {
 function getSpecies(animal) {
   return animal.species;
 }
+console.log(getSpecies(tiger)); // tiger
