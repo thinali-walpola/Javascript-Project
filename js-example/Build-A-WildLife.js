@@ -18,3 +18,8 @@ const getSpecies = (animal) => {
   return animal.species;
 }
 console.log(getSpecies(tiger)); // tiger
+
+const getAge = (animal) => {
+  return animal.age;
+}
+console.log(getAge(tiger));
