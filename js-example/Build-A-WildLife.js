@@ -31,7 +31,8 @@ const addHabitat = (animal,habitat) => {
 console.log(addHabitat(tiger, "Rainforest"));
 
 const updateAge = (animal, newAge) => {
-  animal.age = newAge;
-  return animal;
+  animal.age = newAge;  // update existing property using dot notation
+
+  return animal;     // return the updated object
 }
 console.log(updateAge(elephant, 12));
