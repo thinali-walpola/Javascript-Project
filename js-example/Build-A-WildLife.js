@@ -42,3 +42,7 @@ const removeEndangeredStatus = (animal) => {
   return animal;  // return the updated object
 };
 console.log(removeEndangeredStatus(tiger));
+
+const hasHabitat = (animal) => {
+  return animal.hasOwnProperty(tiger);
+}
