@@ -6,3 +6,10 @@ const tiger = {
     age : 5,  
     isEndangered :true,
 }; // empty object
+
+
+const elephant = {
+  species: "Elephant",
+  age: 10,
+  isEndangered: true
+};
