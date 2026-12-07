@@ -43,8 +43,10 @@ const removeEndangeredStatus = (animal) => {
 };
 console.log(removeEndangeredStatus(tiger));
 
+
 const hasHabitat = (animal) => {
-  return animal.hasOwnProperty("habitat");   // check if "habitat" property exists
-}
+  return animal.hasOwnProperty("habitat"); // check if "habitat" property exists
+};
+
 console.log(hasHabitat(tiger));
 console.log(hasHabitat(elephant));
