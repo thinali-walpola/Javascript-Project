@@ -85,20 +85,22 @@ console.log(validateManifest({
 console.log(validateManifest({}));
 
 
+
 function processManifest(manifest) {
-    const errors = validateManifest(manifest);
-    Object.keys({}).length
-    // 0
+  const errors = validateManifest(manifest);
 
-    Object.keys({ weight: "Invalid" }).length
-    // 1
-    if (Object.keys(errors).length === 0) {
-        // Manifest is valid
-    } else {
-        // Manifest has errors
-    }
+  if (Object.keys(errors).length === 0) {
+
     console.log(`Validation success: ${manifest.containerId}`);
-};
-const normalized = normalizeUnits(manifest);
 
-console.log(`Total weight: ${normalized.weight} kg`);
+    const normalized = normalizeUnits(manifest);
+
+    console.log(`Total weight: ${normalized.weight} kg`);
+
+  } else {
+
+    console.log(`Validation error: ${manifest.containerId}`);
+
+    console.log(errors);
+  }
+}
