@@ -86,7 +86,5 @@ console.log(validateManifest({}));
 
 
 function processManifest(manifest) {
-    console.log("Validation success: 55");
-    console.log("Total weight: 180 kg");
-    console.log(`Validation success: ${containerId}`);
-};
+  const errors = validateManifest(manifest);
+}
