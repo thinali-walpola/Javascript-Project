@@ -74,7 +74,15 @@ function validateManifest(manifest) {
   }
 
   return errors;
-}
+};
+console.log(validateManifest({
+  containerId: 1,
+  destination: "Santa Cruz",
+  weight: 304,
+  unit: "kg",
+  hazmat: false
+}));
+console.log(validateManifest({}));
 
 
 function processManifest(manifest) {
