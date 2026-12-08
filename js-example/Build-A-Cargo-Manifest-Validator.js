@@ -25,10 +25,14 @@ function validateManifest(manifest) {
     const errors = {};
 
     return errors;
-    if (manifest.containerId === undefined) {
-        errors.containerId = "Missing";
-    } else if (!Number.isInteger(manifest.containerId) || manifest.containerId <= 0) {
-        errors.containerId = "Invalid";
+    
+    if (manifest.destination === undefined) {
+        errors.destination = "Missing";
+    } else if (
+        typeof manifest.destination !== "string" ||
+        manifest.destination.trim() === ""
+    ) {
+        errors.destination = "Invalid";
     }
 };
 
