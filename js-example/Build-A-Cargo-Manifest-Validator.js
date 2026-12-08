@@ -99,3 +99,6 @@ function processManifest(manifest) {
     }
     console.log(`Validation success: ${manifest.containerId}`);
 };
+const normalized = normalizeUnits(manifest);
+
+console.log(`Total weight: ${normalized.weight} kg`);
