@@ -1,6 +1,13 @@
 
 console.log("---------------------- Build a Cargo Manifest Validator ----------------------");
 
+const manifest = {
+  containerId: 1,
+  destination: "Monterey, California, USA",
+  weight: 831,
+  unit: "lb",
+  hazmat: false
+};
 
 function normalizeUnits(manifest)  {
     return { containerId: 68, destination: "Salinas", weight: 45.45, unit: "kg", hazmat: true };
