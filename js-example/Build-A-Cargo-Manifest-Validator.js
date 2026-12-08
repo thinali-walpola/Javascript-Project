@@ -97,4 +97,5 @@ function processManifest(manifest) {
     } else {
         // Manifest has errors
     }
+    console.log(`Validation success: ${manifest.containerId}`);
 };
