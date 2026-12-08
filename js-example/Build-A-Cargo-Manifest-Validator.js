@@ -2,15 +2,12 @@
 console.log("---------------------- Build a Cargo Manifest Validator ----------------------");
 
 
-
-function nomalizeUnits(manifest) {
-
-};
-
-function validateManifest(manifest){
+const nomalizeUnits = (manifest) => {
 
 };
+const validateManifest = (manifest) => {
 
-function processManifest (manifest){
+};
+const processManifest = (manifest) => {
 
 };
