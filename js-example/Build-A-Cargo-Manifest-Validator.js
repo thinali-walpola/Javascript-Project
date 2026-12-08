@@ -8,3 +8,6 @@ const nomalizeUnits = (manifest) => {
 const validateManifest = (manifest) => {
 
 };
+const processManifest = (manifest) => {
+
+};
