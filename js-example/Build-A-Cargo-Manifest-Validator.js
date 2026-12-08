@@ -21,20 +21,61 @@ function normalizeUnits(manifest) {
     return newManifest;
 }
 
-function validateManifest(manifest) {
-    const errors = {};
 
-    return errors;
-    
-    if (manifest.destination === undefined) {
-        errors.destination = "Missing";
-    } else if (
-        typeof manifest.destination !== "string" ||
-        manifest.destination.trim() === ""
-    ) {
-        errors.destination = "Invalid";
-    }
-};
+function validateManifest(manifest) {
+  const errors = {};
+
+  // Check containerId
+  if (manifest.containerId === undefined) {
+    errors.containerId = "Missing";
+  } else if (
+    !Number.isInteger(manifest.containerId) ||
+    manifest.containerId <= 0
+  ) {
+    errors.containerId = "Invalid";
+  }
+
+  // Check destination
+  if (manifest.destination === undefined) {
+    errors.destination = "Missing";
+  } else if (
+    typeof manifest.destination !== "string" ||
+    manifest.destination.trim() === ""
+  ) {
+    errors.destination = "Invalid";
+  }
+
+  // Check weight
+  if (manifest.weight === undefined) {
+    errors.weight = "Missing";
+  } else if (
+    typeof manifest.weight !== "number" ||
+    Number.isNaN(manifest.weight) ||
+    manifest.weight <= 0
+  ) {
+    errors.weight = "Invalid";
+  }
+
+  // Check unit
+  if (manifest.unit === undefined) {
+    errors.unit = "Missing";
+  } else if (
+    manifest.unit !== "kg" &&
+    manifest.unit !== "lb"
+  ) {
+    errors.unit = "Invalid";
+  }
+
+  // Check hazmat
+  if (manifest.hazmat === undefined) {
+    errors.hazmat = "Missing";
+  } else if (typeof manifest.hazmat !== "boolean") {
+    errors.hazmat = "Invalid";
+  }
+
+  return errors;
+}
+
 
 function processManifest(manifest) {
     console.log("Validation success: 55");
