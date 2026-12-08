@@ -87,4 +87,9 @@ console.log(validateManifest({}));
 
 function processManifest(manifest) {
   const errors = validateManifest(manifest);
+  Object.keys({}).length
+    // 0
+
+    Object.keys({ weight: "Invalid" }).length
+    // 1
 }
