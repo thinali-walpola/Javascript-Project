@@ -9,12 +9,18 @@ const manifest = {
   hazmat: false
 };
 
-function normalizeUnits(manifest)  {
-    return { containerId: 68, destination: "Salinas", weight: 45.45, unit: "kg", hazmat: true };
-    manifest.weight = weight * 0.45;
-    manifest.unit = "kg";
-    return manifest;
-};
+function normalizeUnits(manifest) {
+  const newManifest = { ...manifest };
+
+  if (newManifest.unit === "lb") {
+    newManifest.weight = newManifest.weight * 0.45;
+  }
+
+  newManifest.unit = "kg";
+
+  return newManifest;
+}
+
 function  validateManifest(manifest) {
   return { containerId: 1, destination: "Santa Cruz", weight: 304, unit: "kg", hazmat: false };
 };
