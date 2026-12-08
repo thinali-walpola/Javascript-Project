@@ -7,7 +7,7 @@ function nomalizeUnits(manifest) {
 
 };
 
-function validateManifest(manifest{
+function validateManifest(manifest){
 
 };
 
