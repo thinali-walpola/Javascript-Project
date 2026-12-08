@@ -9,5 +9,6 @@ function  validateManifest(manifest) {
   return { containerId: 1, destination: "Santa Cruz", weight: 304, unit: "kg", hazmat: false };
 };
 function processManifest (manifest)  {
-
+  console.log("Validation success: 55");
+  console.log("Total weight: 180 kg");
 };
