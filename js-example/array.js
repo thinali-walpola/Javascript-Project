@@ -76,14 +76,7 @@ let fruits = ["apple", "banana", "orange", "mango"];
 console.log(fruits.includes("banana", 2));
 
 const originalArray = [1, 2, 3];
-const copyArray = [].concat(originalArray);
-
-console.log(copyArray); // [1, 2, 3]
-console.log(copyArray === originalArray); // false
-
-
-const originalArray = [1, 2, 3];
-const copyArray = originalArray.slice();
+const copyArray = [...originalArray];
 
 console.log(copyArray); // [1, 2, 3]
 console.log(copyArray === originalArray); // false
