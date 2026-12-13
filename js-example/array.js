@@ -63,3 +63,10 @@ console.log(mixedArray.includes("2")); // true
 
 let arr = [1, 2, 3, 4, 5];
 console.log(arr.includes(3, 3));
+let arr = [1, 2, 3, 4, 5];
+
+console.log(arr.includes(3, 0)); // true
+console.log(arr.includes(3, 1)); // true
+console.log(arr.includes(3, 2)); // true
+console.log(arr.includes(3, 3)); // false
+console.log(arr.includes(3, 4)); // false
