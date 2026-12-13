@@ -48,4 +48,6 @@ array.splice(0);
 
 console.log(array); // []
 
-arr
+array.splice(2);
+
+console.log(array); // []
