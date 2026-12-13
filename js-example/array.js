@@ -21,3 +21,9 @@ let numbers = [1, 2, 3, 4, 5];
 numbers.splice(1, 2, 6, 7, 8);
 
 console.log(numbers); // [1, 6, 7, 8, 4, 5]
+
+let number = [10, 20, 30, 40, 50];
+
+number.splice(2, 1, 100, 200);
+
+console.log(number);
