@@ -51,3 +51,7 @@ console.log(array); // []
 array.splice(2);
 
 console.log(array); // []
+
+let n = [10, 20, 30, 40, 50, 30, 60];
+console.log(n.includes(30, 3)); // true
+console.log(n.includes(30, 4)); // true
