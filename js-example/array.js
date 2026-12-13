@@ -60,3 +60,6 @@ console.log(n.includes(30, 4)); // true
 let mixedArray = [1, "2", 3, "4", 5];
 console.log(mixedArray.includes(2));  // false
 console.log(mixedArray.includes("2")); // true
+
+let arr = [1, 2, 3, 4, 5];
+console.log(arr.includes(3, 3));
