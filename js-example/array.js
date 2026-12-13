@@ -34,3 +34,11 @@ copy.splice(2, 1, 6);
 
 console.log(original); // [1, 2, 3, 4, 5]
 console.log(copy);     // [1, 2, 6, 4, 5]
+
+let fruits = ["apple", "banana", "orange"];
+let newFruits = [...fruits];
+
+newFruits.splice(0, 1, "mango");
+
+console.log(fruits);
+console.log(newFruits);
