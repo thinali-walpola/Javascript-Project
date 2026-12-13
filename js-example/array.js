@@ -16,3 +16,8 @@ let clr = ["red", "green", "blue"];
 clr.splice(1, 2, "yellow", "purple");
 
 console.log(clr);
+
+let numbers = [1, 2, 3, 4, 5];
+numbers.splice(1, 2, 6, 7, 8);
+
+console.log(numbers); // [1, 6, 7, 8, 4, 5]
