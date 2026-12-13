@@ -71,12 +71,9 @@ console.log(arr.includes(3, 2)); // true
 console.log(arr.includes(3, 3)); // false
 console.log(arr.includes(3, 4)); // false
 
-let fruits = ["apple", "banana", "orange", "mango"];
-
-console.log(fruits.includes("banana", 2));
-
 const originalArray = [1, 2, 3];
 const copyArray = [...originalArray];
 
-console.log(copyArray); // [1, 2, 3]
-console.log(copyArray === originalArray); // false
+copyArray.push(4);
+console.log(originalArray); // [1, 2, 3]
+console.log(copyArray);     // [1, 2, 3, 4]
