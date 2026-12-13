@@ -42,3 +42,10 @@ newFruits.splice(0, 1, "mango");
 
 console.log(fruits);
 console.log(newFruits);
+
+let array = [1, 2, 3, 4, 5];
+array.splice(0);
+
+console.log(array); // []
+
+arr
