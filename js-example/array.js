@@ -70,3 +70,7 @@ console.log(arr.includes(3, 1)); // true
 console.log(arr.includes(3, 2)); // true
 console.log(arr.includes(3, 3)); // false
 console.log(arr.includes(3, 4)); // false
+
+let fruits = ["apple", "banana", "orange", "mango"];
+
+console.log(fruits.includes("banana", 2));
