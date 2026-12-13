@@ -27,3 +27,10 @@ let number = [10, 20, 30, 40, 50];
 number.splice(2, 1, 100, 200);
 
 console.log(number);
+
+let original = [1, 2, 3, 4, 5];
+let copy = [...original];
+copy.splice(2, 1, 6);
+
+console.log(original); // [1, 2, 3, 4, 5]
+console.log(copy);     // [1, 2, 6, 4, 5]
