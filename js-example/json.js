@@ -50,3 +50,11 @@ const person = {
 
 console.log(person.name); // "Alice"
 console.log(person.job); // undefined
+
+const pers = {
+  name: "Alice",
+  age: 30
+};
+
+console.log(pers.name); // "Alice"
+console.log(pers.job); // undefined
