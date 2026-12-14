@@ -73,3 +73,16 @@ let { name: personName, age: personAge } = person2;
 
 console.log(personName); // Alice
 console.log(personAge); //  30
+
+const recipe = {
+  name: "Chocolate Cake",
+  ingredients: {
+    flour: "2 cups",
+    sugar: "1 cup"
+  }
+};
+
+// Extract `flour` from `ingredients`
+const { ingredients: { flour } } = recipe;
+
+console.log(flour); // "2 cups"
