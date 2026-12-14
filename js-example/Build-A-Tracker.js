@@ -89,3 +89,11 @@ console.log(recipe1DifficultyLevel);
 recipe1.totalIngredients = getTotalIngredients(recipe1.ingredients);
 
 recipe1.difficultyLevel = getDifficultyLevel(recipe1.cookingTime);
+
+// Recipe 2
+recipe2.totalIngredients = getTotalIngredients(recipe2.ingredients);
+recipe2.difficultyLevel = getDifficultyLevel(recipe2.cookingTime);
+
+// Recipe 3
+recipe3.totalIngredients = getTotalIngredients(recipe3.ingredients);
+recipe3.difficultyLevel = getDifficultyLevel(recipe3.cookingTime);
