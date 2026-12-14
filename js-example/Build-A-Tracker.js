@@ -61,3 +61,9 @@ const recipe3 ={
 const recipe1Name = recipe1.name;
 const recipe2CookingTime = recipe2.cookingTime;
 const recipe3Ingredients = recipe3.ingredients;
+
+console.log(recipe1Name);
+
+console.log(recipe2CookingTime);
+
+console.log(recipe3Ingredients);
