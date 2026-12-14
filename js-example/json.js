@@ -58,3 +58,11 @@ const pers = {
 
 console.log(pers.name); // "Alice"
 console.log(pers.job); // undefined
+
+
+const person1 = { name: "Alice", age: 30, city: "New York" };
+
+const { name, age } = person1;
+
+console.log(name); // Alice
+console.log(age);  // 30
