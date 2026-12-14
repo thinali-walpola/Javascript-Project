@@ -34,3 +34,10 @@ console.log(JSON.stringify(developerObj, null, 2));
   "country": "USA"
 }
 */
+
+const jsonStr = '{"name":"John","age":30,"isAdmin":true}';
+const userObject = JSON.parse(jsonStr);
+console.log(userObject);
+
+// Result:
+// { name: 'John', age: 30, isAdmin: true }
