@@ -57,13 +57,10 @@ const recipe3 ={
   difficultyLevel	: ""
 };
 
+recipes.push(recipe1, recipe2, recipe3);
 
-const recipe1Name = recipe1.name;
-const recipe2CookingTime = recipe2.cookingTime;
-const recipe3Ingredients = recipe3.ingredients;
+console.log(recipes);
 
-console.log(recipe1Name);
-
-console.log(recipe2CookingTime);
-
-console.log(recipe3Ingredients);
+console.log(recipes[0].name); // Spaghetti Carbonara
+console.log(recipes[1].name); // Chicken Curry
+console.log(recipes[2].name); // Vegetable Stir Fry
