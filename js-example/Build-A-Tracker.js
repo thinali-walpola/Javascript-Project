@@ -3,10 +3,7 @@ console.log("Hello, welcome to the tracker!");
 const recipes = [] ;
 
 
-const recipe1 = {
-  name: "Spaghetti Carbonara",
-  ingredients: ["spaghetti", "Parmesan cheese", "pancetta", "black pepper"]
-};
+
 
 /* 
 const recipe2 = [];
@@ -35,3 +32,11 @@ const recipes = {
   }
 };
 */
+
+const recipe1 = {
+  name: "Spaghetti Carbonara",
+  ingredients: ["spaghetti", "Parmesan cheese", "pancetta", "black pepper"],
+  cookingTime : 22,
+  totalIngredients : null ,
+  difficultyLevel : ""
+};
