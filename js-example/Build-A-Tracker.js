@@ -97,3 +97,5 @@ recipe2.difficultyLevel = getDifficultyLevel(recipe2.cookingTime);
 // Recipe 3
 recipe3.totalIngredients = getTotalIngredients(recipe3.ingredients);
 recipe3.difficultyLevel = getDifficultyLevel(recipe3.cookingTime);
+
+console.log(recipes);
