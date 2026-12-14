@@ -41,3 +41,12 @@ console.log(userObject);
 
 // Result:
 // { name: 'John', age: 30, isAdmin: true }
+
+
+const person = {
+  name: "Alice",
+  age: 30
+};
+
+console.log(person.name); // "Alice"
+console.log(person.job); // undefined
