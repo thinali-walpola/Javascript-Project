@@ -64,3 +64,7 @@ console.log(recipes);
 console.log(recipes[0].name); // Spaghetti Carbonara
 console.log(recipes[1].name); // Chicken Curry
 console.log(recipes[2].name); // Vegetable Stir Fry
+
+function getTotalIngredients(ingredients) {
+  return ingredients.length;
+}
