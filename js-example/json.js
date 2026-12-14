@@ -92,5 +92,5 @@ function createPerson(name, age) {
   return { name, age };
 }
 
-let person = createPerson("Charlie", 35);
-console.log(person); // { name: "Charlie", age: 35 }
+let person3 = createPerson("Charlie", 35);
+console.log(person3); // { name: "Charlie", age: 35 }
