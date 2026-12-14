@@ -85,3 +85,7 @@ const recipe1DifficultyLevel = getDifficultyLevel(recipe1.cookingTime);
 
 console.log(recipe1TotalIngredients);
 console.log(recipe1DifficultyLevel);
+
+recipe1.totalIngredients = getTotalIngredients(recipe1.ingredients);
+
+recipe1.difficultyLevel = getDifficultyLevel(recipe1.cookingTime);
