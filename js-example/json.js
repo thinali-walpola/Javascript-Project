@@ -66,3 +66,10 @@ const { name, age } = person1;
 
 console.log(name); // Alice
 console.log(age);  // 30
+
+let person2 = { name: "Alice", age: 30, city: "New York" };
+
+let { name: personName, age: personAge } = person2;
+
+console.log(personName); // Alice
+console.log(personAge); //  30
