@@ -5,4 +5,4 @@ const user = {
 };
 
 const jsonString = JSON.stringify(user);
-console.log(jsonString);
+console.log(jsonString);    //  {"name":"John","age":30,"isAdmin":true}
