@@ -85,3 +85,12 @@ const recipe = {
 // Extract `flour` from `ingredients`
 const flour = recipe.ingredients.flour;
 console.log(flour); // "2 cups"
+
+
+
+function createPerson(name, age) {
+  return { name, age };
+}
+
+let person = createPerson("Charlie", 35);
+console.log(person); // { name: "Charlie", age: 35 }
