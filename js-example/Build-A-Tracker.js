@@ -57,3 +57,7 @@ const recipe3 ={
   difficultyLevel	: ""
 };
 
+
+const recipe1Name = recipe1.name;
+const recipe2CookingTime = recipe2.cookingTime;
+const recipe3Ingredients = recipe3.ingredients;
