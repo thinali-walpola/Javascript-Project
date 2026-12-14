@@ -68,3 +68,13 @@ console.log(recipes[2].name); // Vegetable Stir Fry
 function getTotalIngredients(ingredients) {
   return ingredients.length;
 }
+
+function getDifficultyLevel(cookingTime) {
+  if (cookingTime <= 30) {
+    return "easy";
+  } else if (cookingTime <= 60) {
+    return "medium";
+  } else {
+    return "hard";
+  }
+};
