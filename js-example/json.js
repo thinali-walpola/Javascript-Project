@@ -16,3 +16,21 @@ const developerObj = {
 
 // result: {"firstName":"Jessica","country":"USA"}
 console.log(JSON.stringify(developerObj, ["firstName", "country"]));
+
+const developerObj = {
+  firstName: "Jessica",
+  isAwesome: true,
+  isMusician: true,
+  country: "USA",
+};
+
+console.log(JSON.stringify(developerObj, null, 2));
+
+/* result
+{
+  "firstName": "Jessica",
+  "isAwesome": true,
+  "isMusician": true,
+  "country": "USA"
+}
+*/
