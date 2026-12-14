@@ -83,6 +83,5 @@ const recipe = {
 };
 
 // Extract `flour` from `ingredients`
-const { ingredients: { flour } } = recipe;
-
+const flour = recipe.ingredients.flour;
 console.log(flour); // "2 cups"
