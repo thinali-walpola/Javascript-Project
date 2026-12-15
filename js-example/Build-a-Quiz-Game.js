@@ -50,3 +50,4 @@ function getResults(questionObj, computerChoice) {
     return "The computer's choice is correct!";
   } 
 
+};
