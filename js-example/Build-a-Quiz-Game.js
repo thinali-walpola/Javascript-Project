@@ -34,3 +34,7 @@ const questions = [
     answer: "1990s"
   }
 ];
+
+function getRandomQuestion(question) {
+  return question;
+};
