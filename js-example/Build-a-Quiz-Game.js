@@ -44,3 +44,7 @@ function getRandomComputerChoice(choicesArray) {
   const randomChoice = Math.floor(Math.random() * choicesArray.length);
   return choicesArray[randomChoice];
 };
+
+function getResults (results) {
+
+};
