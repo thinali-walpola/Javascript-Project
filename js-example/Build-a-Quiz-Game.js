@@ -4,15 +4,33 @@ console.log("----------------------------------- Build a Quiz Game -------------
 
 const questions = [
   {
-    category:;
+    category: "Geography",
+    question: "What is the capital city of Sri Lanka's Western Province?",
+    choices: ["Colombo", "Kandy", "Galle"],
+    answer: "Colombo"
   },
   {
-    question:;
+    category: "Science",
+    question: "Which planet is closest to the Sun?",
+    choices: ["Venus", "Mercury", "Mars"],
+    answer: "Mercury"
   },
   {
-    choices:;
+    category: "JavaScript",
+    question: "Which method returns a new array without modifying the original?",
+    choices: ["push()", "splice()", "slice()"],
+    answer: "slice()"
   },
   {
-    answer:;
+    category: "Math",
+    question: "What is 12 multiplied by 8?",
+    choices: ["88", "96", "104"],
+    answer: "96"
+  },
+  {
+    category: "History",
+    question: "In which decade did the World Wide Web become publicly available?",
+    choices: ["1970s", "1980s", "1990s"],
+    answer: "1990s"
   }
 ];
