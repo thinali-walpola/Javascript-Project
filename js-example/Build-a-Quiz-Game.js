@@ -2,4 +2,17 @@
 
 console.log("----------------------------------- Build a Quiz Game ---------------------------------------");
 
-const questions = [];
+const questions = [
+  {
+    category:;
+  },
+  {
+    question:;
+  },
+  {
+    choices:;
+  },
+  {
+    answer:;
+  }
+];
