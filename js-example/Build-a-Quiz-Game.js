@@ -45,7 +45,7 @@ function getRandomComputerChoice(choicesArray) {
   return choicesArray[randomChoice];
 };
 
-function getResults (results) {
+function getResults(questionObj, computerChoice) {
   return "The computer's choice is wrong. The correct answer is:" + correct-answer ;
 };
 
