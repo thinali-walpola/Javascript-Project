@@ -39,3 +39,7 @@ function getRandomQuestion(questionsArray) {
   const randomIndex = Math.floor(Math.random() * questionsArray.length);
   return questionsArray[randomIndex];
 }
+function getRandomComputerChoice(choicesArray) {
+  const randomChoice = Math.floor(Math.random() * choicesArray.length);
+  return choicesArray[randomChoice];
+};
