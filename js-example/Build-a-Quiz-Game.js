@@ -35,6 +35,7 @@ const questions = [
   }
 ];
 
-function getRandomQuestion(question) {
-  return question;
-};
+function getRandomQuestion(questionsArray) {
+  const randomIndex = Math.floor(Math.random() * questionsArray.length);
+  return questionsArray[randomIndex];
+}
