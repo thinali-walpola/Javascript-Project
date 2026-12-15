@@ -46,5 +46,6 @@ function getRandomComputerChoice(choicesArray) {
 };
 
 function getResults (results) {
-
+  return "The computer's choice is wrong. The correct answer is:" + correct-answer ;
 };
+
