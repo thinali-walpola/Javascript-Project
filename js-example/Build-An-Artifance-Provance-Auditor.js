@@ -8,3 +8,7 @@ collection[101] = {
   title: "Golden Mask",
   category: "Ceremonial"
 };
+collection[101].curator = {
+  id: 201,
+  name: "Earl Sinclair"
+};
