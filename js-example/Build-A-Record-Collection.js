@@ -22,7 +22,8 @@ const recordCollection = {
 };
 
 function updateRecords(records, id, prop, value) {
-  records[id][prop] = value;
-  return records;
+  if (prop !== "tracks") {
+    records[id][prop] = value;
+  }
 };
 records[5439]["artist"] = "ABBA";
