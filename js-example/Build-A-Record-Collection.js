@@ -21,4 +21,6 @@ const recordCollection = {
   }
 };
 
-function updateRecords() {};
+function updateRecords(recordCollection,tracks) {
+  return recordCollection , tracks;
+};
