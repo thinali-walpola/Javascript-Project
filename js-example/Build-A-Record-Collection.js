@@ -24,6 +24,10 @@ const recordCollection = {
 function updateRecords(records, id, prop, value) {
   if (prop !== "tracks") {
     records[id][prop] = value;
+  } else {
+    records[id][prop] = records[id][prop] || [];
+    records[id][prop].push(value);
   }
+
 };
 records[5439]["artist"] = "ABBA";
