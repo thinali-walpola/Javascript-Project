@@ -23,4 +23,8 @@ const recordCollection = {
 
 function updateRecords(records, id, prop, value) {
 
+
+  records[id][prop] = value;
+  return records;
+
 };
