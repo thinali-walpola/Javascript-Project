@@ -28,6 +28,6 @@ function updateRecords(records, id, prop, value) {
     records[id][prop] = records[id][prop] || [];
     records[id][prop].push(value);
   }
-
+  return records;
 };
 records[5439]["artist"] = "ABBA";
