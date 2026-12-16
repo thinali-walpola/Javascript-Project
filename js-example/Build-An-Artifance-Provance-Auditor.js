@@ -1,10 +1,10 @@
 
 console.log("----------------------------------- Build An Artifance Provance Auditor ---------------------------------------");
 
-const collection  = {
+const collection = [
   {
-    key : 101 ,
+    key: 101,
     title: "Golden Mask",
     category: "Ceremonial"
   }
-};
+];
