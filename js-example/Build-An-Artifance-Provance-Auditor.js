@@ -36,5 +36,5 @@ const collection = {
   }
 };
 
-console.log( collection[101].title);
+console.log(collection[101].title);
 console.log(collection[101].curator.name);
