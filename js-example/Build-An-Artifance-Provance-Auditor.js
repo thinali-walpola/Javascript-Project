@@ -41,5 +41,5 @@ console.log(collection[101].curator.name);
 
 function  getArtifactTitle(id) {
   artifact =  collection[id].title;
-  artifact.title;
+  return artifact.title;
 };
