@@ -59,5 +59,5 @@ function addTag(id, tag) {
 }
 
 
-collection[101].tags.push("royal");
+addTag(101, "royal");
 console.log(collection[101].tags);
