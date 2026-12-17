@@ -99,3 +99,5 @@ function  updateCurator(id, name) {
 updateCurator(101, "Fran Sinclair");
 console.log(collection[101].curator.name);
 
+
+function buildSummary() {};
