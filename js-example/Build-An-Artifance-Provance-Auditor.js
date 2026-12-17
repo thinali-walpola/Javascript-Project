@@ -86,3 +86,6 @@ function toggleDisplayStatus(id) {
 console.log(collection[102].onDisplay);
 console.log(toggleDisplayStatus(102));
 console.log(collection[102].onDisplay);
+
+function  updateCurator() {};
+
