@@ -49,3 +49,5 @@ function  getArtifactTitle(id) {
 };
 
 console.log(getArtifactTitle(102));
+
+function addTag() {};
