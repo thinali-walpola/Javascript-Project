@@ -100,4 +100,9 @@ updateCurator(101, "Fran Sinclair");
 console.log(collection[101].curator.name);
 
 
-function buildSummary(id) {};
+function buildSummary(id) {
+  const artifact = collection[id];
+  if (!artifact) {
+    return "Artifact not found";
+  }
+};
