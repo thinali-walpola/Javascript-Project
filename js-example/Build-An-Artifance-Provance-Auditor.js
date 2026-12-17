@@ -83,3 +83,6 @@ function toggleDisplayStatus(id) {
     artifact.onDisplay = !artifact.onDisplay;
   }
 }
+console.log(collection[102].onDisplay);
+console.log(toggleDisplayStatus(102));
+console.log(collection[102].onDisplay);
