@@ -41,5 +41,9 @@ console.log(collection[101].curator.name);
 
 function  getArtifactTitle(id) {
   const artifact =  collection[id];
-  return artifact.title;
+  if(collection[id] == undefined){
+    return artifact.title;
+  }else{
+    return "Artifact not found";
+  }
 };
