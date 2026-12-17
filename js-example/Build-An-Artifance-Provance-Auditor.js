@@ -63,8 +63,12 @@ addTag(101, "royal");
 console.log(collection[101].tags);
 
 function moveArtifact(id, gallery, year) {
-  if(collection[id] != undefined) {
-    collection[id].locations.gallery.push("Hall B");
-    collection[id].locations.year.push(2026);
+  const artifact = collection[id];
+
+  if (artifact !== undefined) {
+    artifact.locations.push({
+      gallery: gallery,
+      year: year
+    });
   }
-};
+}
