@@ -22,5 +22,16 @@ const collection = {
     ],
     tags: ["gold", "egypt"],
     onDisplay: true
+  },
+  102 : {
+    title: "Bronze Tablet",
+    category: "Inscription",
+    curator: {
+      id: 202,
+      name: "Robert Sinclair",
+    },
+    locations: [{ gallery: "Archive Wing", year: 2019 }],
+    tags: ["bronze", "writing"],
+    onDisplay: false,
   }
 };
