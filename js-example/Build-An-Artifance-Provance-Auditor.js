@@ -62,4 +62,4 @@ function addTag(id, tag) {
 addTag(101, "royal");
 console.log(collection[101].tags);
 
-function moveArtifact() {};
+function moveArtifact(id, gallery, year) {};
