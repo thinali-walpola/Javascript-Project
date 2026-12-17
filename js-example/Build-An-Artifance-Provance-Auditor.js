@@ -89,5 +89,9 @@ console.log(collection[102].onDisplay);
 
 function  updateCurator(id, name) {
   const artifact = collection[id];
+
+  if (artifact) {
+    artifact.curator.name = name;
+  }
 };
 
