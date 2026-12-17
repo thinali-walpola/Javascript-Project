@@ -8,7 +8,7 @@ const collection = {
     category: "Ceremonial",
     curator: {
       id: 201,
-      name: "Earl Sinclair",
+      name: "Earl Sinclair"
     },
     locations: [
       {
@@ -22,6 +22,5 @@ const collection = {
     ],
     tags: ["gold", "egypt"],
     onDisplay: true
-  },
-  },
+  }
 };
