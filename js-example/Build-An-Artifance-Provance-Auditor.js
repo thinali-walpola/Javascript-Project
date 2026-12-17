@@ -39,7 +39,7 @@ const collection = {
 console.log(collection[101].title);
 console.log(collection[101].curator.name);
 
-function  getArtifactTitle() {
+function  getArtifactTitle(id) {
   artifact =  collection[id].title;
   artifact.title;
 };
