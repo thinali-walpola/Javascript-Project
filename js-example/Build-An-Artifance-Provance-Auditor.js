@@ -50,4 +50,10 @@ function  getArtifactTitle(id) {
 
 console.log(getArtifactTitle(102));
 
-function addTag(id, tag) {};
+function addTag(id, tag) {
+  const artifact = collection[id];
+
+  if (artifact !== undefined && !artifact.tags.includes(tag)) {
+    artifact.tags.push(tag);
+  }
+}
