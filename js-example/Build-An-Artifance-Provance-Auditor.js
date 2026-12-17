@@ -115,3 +115,6 @@ function buildSummary(id) {
 
 console.log(buildSummary(101));
 console.log(buildSummary(102));
+
+
+console.log(buildSummary(101));
