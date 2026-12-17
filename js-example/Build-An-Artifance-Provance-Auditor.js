@@ -47,3 +47,5 @@ function  getArtifactTitle(id) {
     return artifact.title;
   }
 };
+
+console.log(getArtifactTitle(102));
