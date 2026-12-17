@@ -35,3 +35,5 @@ const collection = {
     onDisplay: false,
   }
 };
+
+console.log( collection[101].title);
