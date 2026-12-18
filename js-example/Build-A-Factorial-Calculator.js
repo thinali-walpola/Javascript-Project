@@ -2,4 +2,4 @@
 
 console.log("------------------------------------- Build a Factorial Calculator ---------------------------------------");
 
-const num = ;
+const num = num >= 1 && num <= 20;
