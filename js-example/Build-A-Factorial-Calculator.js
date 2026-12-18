@@ -6,3 +6,5 @@ const num = 5;
 function factorialCalculator(num) {
     return num;
 };
+
+const factorial = factorialCalculator(num);
