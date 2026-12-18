@@ -9,3 +9,4 @@ function factorialCalculator(num) {
 
 const factorial = factorialCalculator(num);
 const resultMsg = "Factorial of "+num+" is "+factorial;
+console.log(resultMsg);
