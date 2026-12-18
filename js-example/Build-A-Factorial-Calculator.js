@@ -6,7 +6,7 @@ const num = 5;
 function factorialCalculator(num) {
     const result = 1;
     do{
-
+        result ++;
     }while(result < num);
     return num;
 };
