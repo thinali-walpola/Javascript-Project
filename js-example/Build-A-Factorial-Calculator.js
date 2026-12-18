@@ -4,12 +4,13 @@ console.log("------------------------------------- Build a Factorial Calculator 
 
 const num = 5;
 function factorialCalculator(num) {
-    const result = 1;
-    do{
-        result ++;
-    }while(result < num);
-    return num;
-};
+    let result = 1;
+
+    for (let i = 1; i <= num; i++) {
+        result = result * i;
+    }
+    return result;
+}
 
 const factorial = factorialCalculator(num);
 const resultMsg = "Factorial of "+num+" is "+factorial;
