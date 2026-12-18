@@ -2,4 +2,4 @@
 
 console.log("------------------------------------- Build A Word Counter ---------------------------------------");
 
-function printCharacters() {};
+function printCharacters(str) {};
