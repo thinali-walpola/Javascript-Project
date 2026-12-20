@@ -6,3 +6,4 @@ function repeatStringNumTimes(str, num) {
 console.log(repeatStringNumTimes("abc", 3));
 console.log( repeatStringNumTimes("abc", -2));
 console.log(repeatStringNumTimes("abc", 0));
+console.log(repeatStringNumTimes("abc", 4));
