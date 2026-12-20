@@ -1,12 +1,12 @@
 console.log("------------------------------------- Build A String Repeating Function ---------------------------------------");
 
 function repeatStringNumTimes(str, num) {
-    let result = "";
-    for (let i = 0; i < num; i++) {
-        result += str;
-    }
-    return result;
-};
+  if (num <= 0) {
+    return "";
+  }
+
+  return str.repeat(num);
+}
 
 console.log(repeatStringNumTimes("*", 3));
 console.log(repeatStringNumTimes("abc", 3));
