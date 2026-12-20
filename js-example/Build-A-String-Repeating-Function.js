@@ -1,6 +1,7 @@
 console.log("------------------------------------- Build A String Repeating Function ---------------------------------------");
 
 function repeatStringNumTimes(str, num) {
+    let result = str * num;
     return str * num;
 };
 
