@@ -1,5 +1,5 @@
 console.log("------------------------------------- Build A String Repeating Function ---------------------------------------");
 
-function repeatStringNumTimes() {
-    
+function repeatStringNumTimes(calc,num) {
+
 };
