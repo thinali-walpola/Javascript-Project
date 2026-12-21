@@ -51,5 +51,6 @@ console.log(`Punctuation Count: ${punctuationCount}`);
 
 
 function getWordCount(sentence) {
-  for() {};
-};
+  let words = sentence.trim().split(/\s+/);
+  return sentence.trim() === "" ? 0 : words.length;
+}
