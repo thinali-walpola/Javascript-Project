@@ -34,4 +34,4 @@ const consonantCount = getConsonantCount("Coding is fun");
 console.log(`Consonant Count: ${consonantCount}`);
 
 
-function getPunctuationCount() {};
+function getPunctuationCount(sentence) {};
