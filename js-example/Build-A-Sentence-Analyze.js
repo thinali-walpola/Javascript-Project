@@ -47,4 +47,4 @@ function getPunctuationCount(sentence) {
 }
 
 const punctuationCount = getPunctuationCount("WHAT?!?!?!?!?");
-console.log(`Punctuation Count: ${consonantCount}`);
+console.log(`Punctuation Count: ${punctuationCount}`);
