@@ -50,8 +50,20 @@ const punctuationCount = getPunctuationCount("WHAT?!?!?!?!?");
 console.log(`Punctuation Count: ${punctuationCount}`);
 
 
-function getWordCount(sentence) {
-  let words = sentence.trim().split(/\s+/);
-  return sentence.trim() === "" ? 0 : words.length;
-}
 
+function getWordCount(sentence) {
+  if (sentence.trim() === "") {
+    return 0;
+  }
+  
+  const words = sentence.trim().split(" ");
+  let count = 0;
+
+  for (const word of words) {
+    if (word !== "") {
+      count++;
+    }
+  }
+
+  return count;
+}
