@@ -32,3 +32,6 @@ console.log(getConsonantCount("Apples are tasty fruits"));
 
 const consonantCount = getConsonantCount("Coding is fun");
 console.log(`Consonant Count: ${consonantCount}`);
+
+
+function getPunctuationCount() {};
