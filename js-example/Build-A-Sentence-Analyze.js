@@ -46,3 +46,4 @@ function getPunctuationCount(sentence) {
   return punctuationCount;
 }
 
+const punctuationCount = getPunctuationCount("WHAT?!?!?!?!?");
