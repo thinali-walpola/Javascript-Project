@@ -54,3 +54,5 @@ function getWordCount(sentence) {
   let words = sentence.trim().split(/\s+/);
   return sentence.trim() === "" ? 0 : words.length;
 }
+
+console.log(getWordCount("Apples are tasty fruits"));
