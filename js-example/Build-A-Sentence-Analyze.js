@@ -2,6 +2,14 @@ console.log("------------------------------------- Build A String Repeating Func
 
 function getVowelCount(sentence) {
   let count = 0;
-  for(let count = 0; count < sentence.index; count++){};
+
+  for (let i = 0; i < sentence.length; i++) {
+    if ("aeiouAEIOU".includes(sentence[i])) {
+      count++;
+    }
+  }
+
   return count;
 }
+
+console.log(getVowelCount("Apples are tasty fruits"));
