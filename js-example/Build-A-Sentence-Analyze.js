@@ -46,4 +46,3 @@ function getPunctuationCount(sentence) {
   return punctuationCount;
 }
 
-console.log(getPunctuationCount("Hello, world!"));
