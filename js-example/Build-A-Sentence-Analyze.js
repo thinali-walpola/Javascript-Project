@@ -69,4 +69,4 @@ function getWordCount(sentence) {
 }
 
 const getWordCount = getWordCount("I love freeCodeCamp");
-console.log(Word Count: ${getWordCount}`);
+console.log(`Word Count: ${getWordCount}`);
