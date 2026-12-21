@@ -67,4 +67,5 @@ function getWordCount(sentence) {
 
   return count;
 }
-const getWordCount = getWordCount("This is a sentence with multiple words.");
+
+const getWordCount = getWordCount("I love freeCodeCamp");
