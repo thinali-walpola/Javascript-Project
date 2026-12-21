@@ -12,3 +12,4 @@ function getVowelCount(sentence) {
   return count;
 }
 
+const vowelCount = getVowelCount("Apples are tasty fruits");
