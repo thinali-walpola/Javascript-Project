@@ -12,4 +12,3 @@ function getVowelCount(sentence) {
   return count;
 }
 
-console.log(getVowelCount("Apples are tasty fruits"));
