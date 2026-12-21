@@ -50,4 +50,4 @@ const punctuationCount = getPunctuationCount("WHAT?!?!?!?!?");
 console.log(`Punctuation Count: ${punctuationCount}`);
 
 
-function getWordCount() {};
+function getWordCount(sentence) {};
