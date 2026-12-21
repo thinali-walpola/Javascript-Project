@@ -29,3 +29,5 @@ function getConsonantCount(sentence) {
 }
 
 console.log(getConsonantCount("Apples are tasty fruits"));
+
+const consonantCount = getConsonantCount("Coding is fun");
