@@ -16,4 +16,4 @@ const vowelCount = getVowelCount("Apples are tasty fruits");
 console.log(`Vowel Count: ${vowelCount}`);
 
 
-function getConsonantCount() {};
+function getConsonantCount(sentence) {};
