@@ -55,4 +55,3 @@ function getWordCount(sentence) {
   return sentence.trim() === "" ? 0 : words.length;
 }
 
-console.log(getWordCount("Apples are tasty fruits"));
