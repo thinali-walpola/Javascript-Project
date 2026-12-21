@@ -2,6 +2,6 @@ console.log("------------------------------------- Build A String Repeating Func
 
 function getVowelCount(sentence) {
   let count = 0;
-
+  for(){};
   return count;
 }
