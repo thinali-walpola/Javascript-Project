@@ -16,4 +16,16 @@ const vowelCount = getVowelCount("Apples are tasty fruits");
 console.log(`Vowel Count: ${vowelCount}`);
 
 
-function getConsonantCount(sentence) {};
+function getConsonantCount(sentence) {
+  let consonantCount = 0;
+
+  for (let i = 0; i < sentence.length; i++) {
+    if (!"aeiou".includes(sentence[i].toLowerCase()) && /[a-z]/i.test(sentence[i])) {
+      consonantCount++;
+    }
+  }
+
+  return consonantCount;
+}
+
+console.log(getConsonantCount("Apples are tasty fruits"));
