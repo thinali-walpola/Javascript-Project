@@ -1,2 +1,4 @@
 
 console.log("-------------------------------  Implement the Mutations Algorithm ----------------------------------------- ");
+
+function mutation() {};
