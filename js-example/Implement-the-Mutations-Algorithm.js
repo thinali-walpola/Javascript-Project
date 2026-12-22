@@ -2,4 +2,5 @@
 console.log("-------------------------------  Implement the Mutations Algorithm ----------------------------------------- ");
 
 function mutation(arr) {};
-mutation(["hello", "hey"]);
+mutation(["hello", "hey"]); //false
+mutation(["zyxwvutsrqponmlkjihgfedcba", "qrstu"]) ; //true
