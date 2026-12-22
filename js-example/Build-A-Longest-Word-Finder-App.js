@@ -1,4 +1,6 @@
 
 console.log("----------------------------------------  Build a Longest Word Finder App  --------------------------------------");
 
-function findLongestWordLength(findLongestWordLength) {};
+function findLongestWordLength(findLongestWordLength) {
+    for() {};
+};
