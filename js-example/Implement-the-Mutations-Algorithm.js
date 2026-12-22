@@ -10,3 +10,4 @@ mutation(["floor", "for"]); //true
 mutation(["hello", "neo"]) // false
 mutation(["ate", "date"]); // false
 mutation(["Tiger", "Zebra"]) ; //fasle
+mutation(["Noel", "Ole"]); // true
