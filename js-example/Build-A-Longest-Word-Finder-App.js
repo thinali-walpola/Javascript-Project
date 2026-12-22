@@ -4,3 +4,5 @@ console.log("----------------------------------------  Build a Longest Word Find
 function findLongestWordLength(findLongestWordLength) {
     for() {};
 };
+
+findLongestWordLength("The quick brown fox jumped over the lazy dog");
