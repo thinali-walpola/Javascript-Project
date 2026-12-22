@@ -7,3 +7,4 @@ mutation(["zyxwvutsrqponmlkjihgfedcba", "qrstu"]) ; //true
 mutation(["Mary", "Army"]); // true
 mutation(["Alien", "line"]); //true
 mutation(["floor", "for"]); //true
+mutation(["hello", "neo"]) // false
