@@ -1,12 +1,17 @@
 
 console.log("----------------------------------------  Build a Longest Word Finder App  --------------------------------------");
 
-function findLongestWordLength(findLongestWordLength) {
-  const count = 0;
-  for(let i =0; i <= findLongestWordLength; i++) {
-    count++;
-  };
-};
+function findLongestWordLength(sentence) {
+  const words = sentence.split(" ");
+  let longestWord = 0;
 
+  for (let word of words) {
+    if (word.length > longestWord) {
+      longestWord = word.length;
+    }
+  }
 
-findLongestWordLength("The quick brown fox jumped over the lazy dog");
+  return longestWord;
+}
+
+console.log(findLongestWordLength("The quick brown fox jumped over the lazy dog"));
