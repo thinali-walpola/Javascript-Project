@@ -34,3 +34,4 @@ function lookUpProfile(contacts) {};
 lookUpProfile("Kristian", "lastName");
 \lookUpProfile("Sherlock", "likes");
 lookUpProfile("Harry", "likes");
+lookUpProfile("Bob", "number");
