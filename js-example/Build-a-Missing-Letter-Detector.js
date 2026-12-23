@@ -6,6 +6,6 @@ function fearNotLetter(str) {
 };
 
 fearNotLetter("stvwx");
-fearNotLetter("bcdf");
-fearNotLetter("abcdefghijklmnopqrstuvwxyz");
-fearNotLetter("abce");
+fearNotLetter("bcdf"); // e
+fearNotLetter("abcdefghijklmnopqrstuvwxyz"); // underline
+fearNotLetter("abce"); //d
