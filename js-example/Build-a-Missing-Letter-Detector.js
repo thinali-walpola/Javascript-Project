@@ -15,6 +15,7 @@ function fearNotLetter(str) {
 };
 
 fearNotLetter("stvwx"); // i
-fearNotLetter("bcdf"); // e
-fearNotLetter("abcdefghijklmnopqrstuvwxyz"); // undefined
-fearNotLetter("abce"); //d
+console.log(fearNotLetter("abce"));     // "d"
+console.log(fearNotLetter("abcdefghjklm")); // "i"
+console.log(fearNotLetter("stvwx"));    // "u"
+console.log(fearNotLetter("abcdefghijklmnopqrstuvwxyz")); // undefined
