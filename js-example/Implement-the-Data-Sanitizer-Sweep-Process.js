@@ -12,3 +12,4 @@ cleanLogs(logs_1, ["a", "A", "c", "T"]);
 cleanLogs(logs_2, ["a", "A", "c", "T"]);
 cleanLogs(logs_2, ["a", "A", "c", "T"]);
 cleanLogs(logs_3, ["a", "A", "c", "T"]);
+cleanLogs(logs_3, ["a", "A", "c", "T"]);
