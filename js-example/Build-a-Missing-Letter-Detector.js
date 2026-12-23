@@ -6,3 +6,4 @@ function fearNotLetter(str) {
 };
 
 fearNotLetter("stvwx");
+fearNotLetter("bcdf");
