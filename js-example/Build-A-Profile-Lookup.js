@@ -30,3 +30,5 @@ let contacts = [
 
 
 function lookUpProfile(contacts) {};
+
+lookUpProfile("Kristian", "lastName");
