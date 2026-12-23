@@ -5,3 +5,4 @@ console.log("------------------------------------- Build A String Repeating Func
 function sanitizeLog() {};
 
 sanitizeLog("WARN: Disk usage at 92%, threshold=90%",["a", "A", "d", "e"]);
+anitizeLog("TESTING: No Disallowed Characters", ["A", "b", "z", "Y"]);
