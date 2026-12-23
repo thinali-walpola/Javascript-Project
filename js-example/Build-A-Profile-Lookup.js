@@ -43,9 +43,14 @@ function lookUpProfile(name, prop) {
   return "No such contact";
 };
 
-lookUpProfile("Kristian", "lastName");
-\lookUpProfile("Sherlock", "likes");
-lookUpProfile("Harry", "likes");
-lookUpProfile("Bob", "number");
-lookUpProfile("Bob", "potato");
-lookUpProfile("Akira", "address");
+console.log(lookUpProfile("Kristian", "lastName"));
+// Vos
+
+console.log(lookUpProfile("Sherlock", "likes"));
+// ["Intriguing Cases", "Violin"]
+
+console.log(lookUpProfile("Bob", "number"));
+// No such contact
+
+console.log(lookUpProfile("Akira", "address"));
+// No such property
