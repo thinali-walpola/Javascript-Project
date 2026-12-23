@@ -5,7 +5,7 @@ function fearNotLetter(str) {
     let word = "";
 };
 
-fearNotLetter("stvwx");
+fearNotLetter("stvwx"); // i
 fearNotLetter("bcdf"); // e
 fearNotLetter("abcdefghijklmnopqrstuvwxyz"); // underline
 fearNotLetter("abce"); //d
