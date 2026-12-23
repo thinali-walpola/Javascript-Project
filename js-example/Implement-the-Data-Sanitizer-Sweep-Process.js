@@ -10,3 +10,4 @@ anitizeLog("TESTING: No Disallowed Characters", ["A", "b", "z", "Y"]);
 function cleanLogs() {};
 cleanLogs(logs_1, ["a", "A", "c", "T"]);
 cleanLogs(logs_2, ["a", "A", "c", "T"]);
+cleanLogs(logs_2, ["a", "A", "c", "T"]);
