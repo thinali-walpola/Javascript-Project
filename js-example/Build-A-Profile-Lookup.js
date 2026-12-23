@@ -32,3 +32,4 @@ let contacts = [
 function lookUpProfile(contacts) {};
 
 lookUpProfile("Kristian", "lastName");
+\lookUpProfile("Sherlock", "likes");
