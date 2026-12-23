@@ -4,3 +4,5 @@ console.log("------------------------------------- Build a Missing Letter Detect
 function fearNotLetter(str) {
     let word = "";
 };
+
+fearNotLetter("stvwx");
