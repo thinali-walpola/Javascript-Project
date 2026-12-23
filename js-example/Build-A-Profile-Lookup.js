@@ -35,3 +35,4 @@ lookUpProfile("Kristian", "lastName");
 \lookUpProfile("Sherlock", "likes");
 lookUpProfile("Harry", "likes");
 lookUpProfile("Bob", "number");
+lookUpProfile("Bob", "potato");
