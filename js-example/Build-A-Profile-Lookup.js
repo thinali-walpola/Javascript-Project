@@ -29,4 +29,4 @@ let contacts = [
 ];
 
 
-function lookUpProfile() {};
+function lookUpProfile(contacts) {};
