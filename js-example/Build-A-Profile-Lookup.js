@@ -36,3 +36,4 @@ lookUpProfile("Kristian", "lastName");
 lookUpProfile("Harry", "likes");
 lookUpProfile("Bob", "number");
 lookUpProfile("Bob", "potato");
+lookUpProfile("Akira", "address");
