@@ -16,5 +16,5 @@ function fearNotLetter(str) {
 
 fearNotLetter("stvwx"); // i
 fearNotLetter("bcdf"); // e
-fearNotLetter("abcdefghijklmnopqrstuvwxyz"); // underline
+fearNotLetter("abcdefghijklmnopqrstuvwxyz"); // undefined
 fearNotLetter("abce"); //d
