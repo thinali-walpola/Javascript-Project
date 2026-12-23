@@ -1,4 +1,4 @@
 
 console.log("------------------------------------- Build a Missing Letter Detector ---------------------------------------");
 
-function fearNotLetter() {};
+function fearNotLetter(str) {};
